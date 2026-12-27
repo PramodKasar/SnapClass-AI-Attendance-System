@@ -27,13 +27,19 @@ A Streamlit app that takes classroom attendance using face recognition or voice 
 
 ## Tech stack
 
-| Area | Tools |
-|---|---|
-| Interface | Streamlit |
-| Face recognition | dlib, face_recognition_models, scikit-learn |
-| Voice recognition | Resemblyzer, Librosa |
-| Database | Supabase |
-| Other | bcrypt, segno (QR codes), NumPy, pandas, Pillow |
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+| Layer | Technology | Used for |
+|---|---|---|
+| Language | Python 3.11 | Whole application |
+| Interface | Streamlit, HTML, CSS | Pages, dialogs, camera and audio input, styling |
+| Face recognition | dlib, face_recognition_models | Face detection and 128-value embeddings |
+| Classification | scikit-learn (linear SVM) | Matching faces to students |
+| Voice recognition | Resemblyzer, Librosa | Voice embeddings and audio segmentation |
+| Database | Supabase (PostgreSQL) | Users, subjects, enrollments and attendance |
+| Security | bcrypt | Teacher password hashing |
+| Data | NumPy, pandas | Embedding math and attendance reports |
+| Utilities | segno, Pillow | QR codes and image handling |
 
 ## Project structure
 
